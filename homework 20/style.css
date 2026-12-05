@@ -1,0 +1,352 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  padding: 25px;
+  height: 10dvh;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  left: 0;
+}
+header nav {
+  display: flex;
+  gap: 20px;
+}
+header nav a {
+  color: black;
+  text-decoration: none;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+main {
+  display: flex;
+  width: 100%;
+}
+main img {
+  width: 50%;
+}
+main .rightmain {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 244, 230);
+}
+main .rightmain img {
+  width: 10dvw;
+}
+main .rightmain .buttons {
+  display: flex;
+  gap: 20px;
+}
+main .rightmain .buttons #shop {
+  border: none;
+  background-color: black;
+  color: white;
+}
+main .rightmain .buttons #shop:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+main .rightmain .buttons #learn {
+  border: 1px solid black;
+}
+main .rightmain .buttons #learn:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+main .rightmain .buttons button {
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-size: large;
+}
+
+section {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+section .sectop {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+section .cards {
+  display: flex;
+  justify-content: space-between;
+}
+section .cards .card {
+  background-color: lightsalmon;
+  padding: 20px;
+  border-radius: 15px;
+  height: 70dvh;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+section .cards .card .cardbtm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+section .cards .card .cardbtm button {
+  font-size: large;
+  padding: 15px 30px;
+  color: white;
+  background-color: transparent;
+  text-align: center;
+  width: 33%;
+  border: 1px solid white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+section .cards .card .cardbtm button:hover {
+  text-decoration: underline;
+}
+
+.treasure {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+.treasure button {
+  padding: 10px 30px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: large;
+}
+.treasure button:hover {
+  text-decoration: underline;
+}
+
+.shops {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.shops .sectop .sectopleft {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.shops .sectop button {
+  font-size: large;
+  padding: 15px 30px;
+  color: white;
+  background-color: black;
+  width: 15%;
+  height: 8dvh;
+  border: 1px solid white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.shops .sectop button:hover {
+  text-decoration: underline;
+}
+.shops .shopcards {
+  display: flex;
+}
+.shops .shopcards .shopcard {
+  padding: 10px;
+  width: 25%;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.shops .shopcards .shopcard img {
+  width: 100%;
+  height: 50dvh;
+}
+.shops .shopcards .shopcard .cardbottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.purp {
+  background-color: rgb(109, 70, 236);
+  color: white;
+  padding: 60px 25px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.purp .infos {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+.purp .infos .infoo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px;
+  border-top: 1px solid rgb(255, 173, 255);
+}
+
+.form {
+  height: 100dvh;
+  background: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.form .thingy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form .thingy form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form .thingy #input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: black;
+  width: 100%;
+}
+.form .thingy .formbtm {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.form .thingy .formbtm button {
+  padding: 10px 30px;
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.form .thingy .formbtm button:hover {
+  background-color: black;
+  color: white;
+}
+
+footer {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+footer .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+footer .btm {
+  display: flex;
+  justify-content: space-between;
+}
+footer .btm .btmmid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+footer nav {
+  display: flex;
+  gap: 20px;
+}
+footer nav a {
+  font-size: larger;
+  color: black;
+  text-decoration: none;
+}
+footer nav a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .wrapper main {
+    flex-direction: column;
+    width: 100%;
+  }
+  .wrapper main img {
+    width: 100%;
+  }
+  .wrapper main .rightmain {
+    width: 100%;
+  }
+  .wrapper main .rightmain img {
+    width: 8dvw;
+  }
+  .wrapper section {
+    width: 100%;
+  }
+  .wrapper section .cards {
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+  }
+  .wrapper section .cards .card {
+    width: 100%;
+  }
+  .wrapper .shops .sectop {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .wrapper .shops .sectop button {
+    width: 50%;
+  }
+  .wrapper .shops .shopcards {
+    flex-direction: column;
+    width: 100%;
+  }
+  .wrapper .shops .shopcards .shopcard {
+    width: 100%;
+  }
+  .purp {
+    flex-direction: column;
+  }
+  .purp .infos {
+    width: 100%;
+  }
+  .purp .infos .infoo {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+@media (max-width: 768px) {
+  footer .top {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  footer .btm {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}/*# sourceMappingURL=style.css.map */
